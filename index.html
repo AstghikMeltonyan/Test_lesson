@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hover</title>
+</head>
+<style>
+  body {
+    background: #00000023;
+  }
+
+  .container {
+    width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 50px;
+  }
+
+  h1 {
+    margin-bottom: 60px;
+    font-size: 42px;
+    color: rgb(1, 1, 101);
+  }
+
+  .wrapper {
+    display: flex;
+    justify-content: space-evenly;
+  }
+
+  .box {
+    position: relative;
+    width: 250px;
+    height: 350px;
+    border: 4px solid rgba(0, 0, 38, 0.608);
+    cursor: pointer;
+  }
+
+  .box img {
+    object-fit: cover;
+    position: absolute;
+    top: -200%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    transition: all 1.5s ease-out;
+  }
+
+  .box_1.active img {
+    top: 0;
+  }
+
+  .box_2.active img {
+    top: 0;
+  }
+
+  .box_3.active img {
+    top: 0;
+  }
+
+  .box_4.active img {
+    top: 0;
+  }
+</style>
+
+<body>
+  <div class="container">
+    <h1>Добро пожаловать на пробный урок!</h1>
+    <div class="wrapper">
+      <div class="box_1 box">
+        <img src="./../Project-Travel-master/images/g-1.jpg" alt="">
+      </div>
+      <div class="box_2 box">
+        <img src="./../Project-Travel-master/images/p-2.jpg" alt="">
+      </div>
+      <div class="box_3 box">
+        <img src="./../Project-Travel-master/images/g-3.jpg" alt="">
+      </div>
+      <div class="box_4 box">
+        <img src="./../Project-Travel-master/images/p-4.jpg" alt="">
+      </div>
+    </div>
+  </div>
+  <script>
+    const box_1 = document.querySelector('.box_1');
+    const box_2 = document.querySelector('.box_2');
+    const box_3 = document.querySelector('.box_3');
+    const box_4 = document.querySelector('.box_4');
+    console.log(box_1);
+    box_1.addEventListener('click', () => {
+      box_1.classList.toggle('active')
+    })
+    box_2.addEventListener('click', () => {
+      box_2.classList.add('active')
+    })
+    box_3.addEventListener('click', () => {
+      box_3.classList.add('active')
+    })
+    box_4.addEventListener('click', () => {
+      box_4.classList.toggle('active')
+    })
+  </script>
+</body>
+
+</html>
